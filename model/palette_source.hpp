@@ -58,7 +58,7 @@ namespace Texpainter::Model
 		}
 
 	private:
-		Palette const* r_pal;
+		Palette const* r_pal{};
 		std::string m_name;
 	};
 }
